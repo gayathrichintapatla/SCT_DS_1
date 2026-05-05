@@ -25,4 +25,4 @@ genders in a population.
 - Most countries have populations under 100 million
 
 ## 👤 Author
-Your Name | SkillCraft Technology Data Science Internship
+GAYATHRI | SkillCraft Technology Data Science Internship
